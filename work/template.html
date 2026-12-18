@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@@hash@@'; style-src 'unsafe-inline'; img-src data:; media-src data:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e8f7ff">
+<title>寒假社團探險隊｜鶯歌國小 115 學年度寒假育樂營</title>
+<style>@@css@@</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a href="#home" class="brand" id="logo" aria-label="鶯歌國小，回到最上方"></a>
+<nav aria-label="主選單">
+<button class="navitem current" data-act="explore" data-icon="compass"><span>探索社團</span></button>
+<button class="navitem" data-act="games" data-icon="game">小遊戲</button>
+<button class="navitem" data-act="parent" data-icon="book">家長專區</button>
+</nav>
+<button class="saved" data-act="saved" data-icon="heart"><span>我的收藏</span><b id="count">0</b></button>
+</div></header>
+<section class="hero" id="home">
+<div id="snow" aria-hidden="true"></div>
+<div class="wrap intro">
+<div class="date" data-icon="calendar">115 學年度 <i></i> 1/21 ～ 2/3</div>
+<h1><span>寒假社團</span><span>探險隊</span></h1>
+<p>點點看，找到你最想玩的社團！</p>
+<div class="actions"><button class="pill sunny" data-play="0" data-icon="hear">聽聽介紹</button><button class="pill white" data-act="video" data-icon="play">看小短片</button></div>
+</div>
+</section>
+<main class="wrap" id="explore">
+<div class="toolbar">
+<h2><span id="star"></span>你想玩什麼？</h2>
+<div class="filters">
+<label data-icon="grade"><select id="grade" aria-label="選擇年級"><option value="">所有年級</option><option value="1">一年級</option><option value="2">二年級</option><option value="3">三年級</option><option value="4">四年級</option><option value="5">五年級</option><option value="6">六年級</option></select></label>
+<label data-icon="clock"><select id="period" aria-label="選擇時段"><option value="">所有時段</option><option>上午</option><option>中午</option><option>下午</option></select></label>
+</div></div>
+<div id="categories" aria-label="活動種類" role="group"></div>
+<div id="results" role="status"></div>
+<div id="cards"></div>
+<div class="bottom"><button class="pill blue" data-act="games" data-icon="game">來玩小遊戲</button><button class="pill white" data-act="saved" data-icon="heart">看看我的收藏</button></div>
+</main>
+<footer>鶯歌國小 115 學年度寒假育樂營<br>這裡可以試選，正式報名請家長到學校系統辦理。</footer>
+<dialog id="popup" aria-labelledby="popupTitle">
+<div class="dhead"><button id="back" data-act="back" aria-label="回上一頁"></button><h2 id="popupTitle"></h2><button class="close" data-act="close" aria-label="關閉" data-icon="close" autofocus></button></div>
+<div id="panel"></div></dialog>
+<div id="toast" role="status"></div>
+<script>@@js@@</script>
+</body></html>

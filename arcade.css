@@ -1,0 +1,139 @@
+.cardTop{position:relative}
+.clubActions,.movieEnd,.progressTop,.gameFilters,.playtools,.playfoot,.points,.gold{display:flex;align-items:center;gap:8px}
+.clubActions{padding:0 14px 15px}
+.clubActions button{flex:1;min-height:43px;border-radius:14px;gap:6px;background:#fff0e5;color:#a94b18;font-size:16px}
+.clubActions button+button{background:#f0ecff;color:#6745b9}
+.clubActions button>.i-game,.movieEnd .i-game{color:inherit}
+.clubActions button:hover,.playroom button:hover,.gameFilters button:hover{filter:brightness(.96)}
+.clubActions.inDetail{padding:0;margin-bottom:18px;gap:12px}
+.inDetail button{font-size:18px;min-height:50px}
+.inDetail button+button{flex:1.5}
+.movieEnd{justify-content:center;gap:16px;margin:18px 0 5px}
+#panel video{aspect-ratio:16/9;object-fit:contain}
+.theatre{border-radius:18px;overflow:hidden;background:#112e50}
+#panel .theatre video{cursor:pointer;border-radius:0}
+.movieBar{display:flex;align-items:center;gap:10px;padding:4px 8px;color:white;font-size:14px}
+.movieBar button{width:42px;height:42px;flex:none;border-radius:14px}
+.movieBar button:hover{background:#ffffff22}
+.movieBar .i-play{color:#3386dd}
+.movieBar button[hidden]{display:none}
+.movieBar input{flex:1;width:10%;min-width:0;height:36px;accent-color:#ffcd47}
+.movieTime{white-space:nowrap;font-variant-numeric:tabular-nums}
+.theatre:fullscreen{display:flex;flex-direction:column;border-radius:0;background:#070f1f}
+#panel .theatre:fullscreen video{height:calc(100% - 50px)}
+@media(max-width:510px){.movieBar{gap:4px;padding:3px 5px;font-size:12px}.movieBar button{width:37px}}
+.progressTop{justify-content:space-between;padding:3px 0 15px;flex-wrap:wrap}
+.gold{font-weight:800;color:#884307;background:#fff6d8;padding:6px 13px;border-radius:20px}
+.gameFilters button{font-size:16px;color:#355785;background:#eaf5ff;padding:8px 15px;border-radius:22px}
+.gameFilters [aria-pressed=true]{background:#217be0;color:white}
+.gameShelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px 13px;margin:3px 0 8px}
+.gameShelf .option{position:relative;line-height:1.4;font-size:18px}
+.gameShelf .option small{font-weight:650}
+.medal{position:absolute;top:8px;right:8px;background:white;display:flex;padding:4px;border-radius:50%;box-shadow:0 2px 6px #1e345829}
+.playroom{max-width:min(100%,690px,max(330px,calc(124dvh - 340px)));margin:auto}
+.playtools,.playfoot{justify-content:space-between}
+.playtools button,.playfoot button{font-size:16px;min-height:42px;padding:8px 13px;border-radius:16px;background:#e7f4ff;color:#10528f;box-shadow:inset 0 -3px #135d9812}
+.playtools button[aria-pressed=false]{color:#66707d;background:#f0f1f6}
+.points{margin-right:auto;gap:5px;font-size:17px;white-space:nowrap}
+.playhint{font-size:17px;background:#fff8db;color:#824100;padding:8px 9px;text-align:center;line-height:1.4;font-weight:750;margin:10px 0;border-radius:13px;text-wrap:balance}
+.playfield{position:relative}
+.playfield canvas{display:block;touch-action:none;cursor:pointer;width:100%;aspect-ratio:4/3;border-radius:20px;user-select:none;-webkit-user-select:none}
+.playfield canvas:focus-visible{outline:3px solid #79ceff;outline-offset:2px}
+.playfoot{margin-top:11px}
+.playfoot .choosegame{background:#efeaff;color:#624197}
+.playfoot .toclub{background:#dff7ef;color:#1b6959}
+.congrats:not([hidden]){display:grid;place-items:center;position:absolute;inset:0;background:#112f565e;border-radius:20px}
+.congrats>div{background:#fffef7;padding:12px 20px 19px;box-shadow:0 6px #a1d9ff,0 12px 28px #172b5644;max-width:95%;border-radius:26px;text-align:center;animation:arrive .2s ease-out}
+.congrats strong{display:block;margin:5px 0 14px;font-size:22px;color:#173b72}
+.congrats button{margin:0 4px}
+@media(max-width:1160px){
+.clubActions:not(.inDetail){padding:0 9px 11px;gap:6px}
+.clubActions:not(.inDetail) button{font-size:15px;gap:4px}
+}
+@media(max-width:700px){
+.gameShelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 8px}
+.gameShelf .option{font-size:16px;gap:2px;padding-bottom:11px}
+.progressTop{padding:0 3px 10px;justify-content:center}
+.gameFilters{gap:6px}
+.gameFilters button,.gold{font-size:14px;padding:8px 12px}
+.clubActions:not(.inDetail){padding:0 7px 9px;gap:4px}
+.clubActions:not(.inDetail) button{font-size:14px;gap:3px;border-radius:11px}
+.clubActions:not(.inDetail) svg{width:17px}
+.inDetail button{font-size:16px}
+.playtools,.playfoot{gap:5px}
+.playtools button,.playfoot button{font-size:14px;padding:7px 10px;gap:4px}
+.points{font-size:15px;gap:2px}
+.points svg{width:20px}
+.playhint{font-size:15px;margin:8px 0}
+.congrats strong{font-size:18px}
+.congrats>div{padding:8px 10px 14px}
+}
+@media(max-width:410px){
+.clubActions:not(.inDetail) button{font-size:13px;gap:3px}
+.clubActions:not(.inDetail) svg{width:16px}
+}
+@media(max-width:365px){
+.clubActions:not(.inDetail){padding:0 5px 8px}
+.clubActions:not(.inDetail) button{font-size:12px;gap:2px}
+.clubActions:not(.inDetail) svg{width:14px}
+.playtools button,.playfoot button{font-size:13px;padding:6px 7px}
+.points{font-size:14px}
+}
+@media(max-height:570px) and (orientation:landscape){
+dialog.wide:has(.playroom){max-height:97dvh}
+dialog:has(.playroom) .dhead{padding:4px 14px}
+dialog:has(.playroom) .dhead h2{font-size:18px}
+dialog:has(.playroom) #panel{padding:0 10px 6px}
+.playroom{display:grid;grid-template-columns:minmax(0,1fr) 150px;grid-template-rows:auto 1fr auto;gap:5px 10px;max-width:calc(128dvh + 78px)}
+.playfield{grid-column:1;grid-row:1/4;align-self:center}
+.playtools,.playfoot{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+.playhint{font-size:13px;align-self:center;padding:5px;margin:0}
+.playfoot{margin:0}
+.playroom button{font-size:13px;padding:5px 7px;min-height:36px}
+.playtools .points{margin:0;font-size:14px}
+}
+@media(max-width:1024px), (pointer:coarse){
+.gameFilters button,.playtools button,.playfoot button,.movieBar button,.movieBar input,.clubActions button{min-height:44px}
+.movieBar button{min-width:44px}
+.movieBar{padding:2px 5px}
+.movieBar input{margin:0}
+#panel .bb-play .bb-nav button,#panel .bb-play .bb-win button,#panel .hoopPark button{min-height:44px}
+#panel .hoopPark .hp-flex>button{min-width:44px}
+}
+@media(max-width:355px){
+#panel .bb-play .bb-nav button{padding:6px;font-size:13px}
+#panel .hoopPark .hp-progress svg{width:15px}
+#panel .hoopPark .hp-more button{font-size:13px}
+.playtools button{min-width:44px}
+}
+@media(orientation:landscape) and (max-height:570px){
+dialog.wide:has(.playroom,.theatre,.bb-play,.hoopPark){max-height:calc(100dvh - 6px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}
+dialog.wide .dhead{padding:2px 12px}
+dialog.wide .dhead h2{font-size:18px}
+dialog.wide #panel{padding:0 8px 5px}
+dialog.wide #panel:has(.theatre){display:flex;align-items:center;gap:10px;justify-content:center}
+#panel .theatre:not(:fullscreen){width:min(100% - 135px,calc(177.77dvh - 197px - 1.78 * env(safe-area-inset-bottom)))}
+#panel .theatre+.hint{width:118px;font-size:13px}
+.movieEnd{flex-direction:column;gap:14px;min-width:123px;margin:0}
+.movieEnd .pill{font-size:15px;padding:8px 10px;width:100%}
+.playroom{max-width:calc(128dvh + 78px - 1.33 * env(safe-area-inset-bottom))}
+.playfoot{gap:3px}
+.playhint{margin:0}
+#panel .hoopPark{display:grid;grid-template-columns:1fr 154px;gap:4px 10px;margin:auto;max-width:calc(162dvh + 55px - 1.7 * env(safe-area-inset-bottom))}
+#panel .hoopPark .hp-scene{grid-column:1;grid-row:1/4;width:100%;margin:0}
+#panel .hoopPark canvas{height:calc(100dvh - 66px - env(safe-area-inset-bottom));max-width:100%}
+#panel .hoopPark .hp-flex{flex-wrap:wrap;justify-content:center;gap:4px}
+#panel .hoopPark .hp-left{width:100%;font-size:14px;margin:0}
+#panel .hoopPark .hp-progress svg{width:18px}
+#panel .hoopPark .hp-flex button{padding:5px 7px;font-size:13px}
+#panel .hoopPark .hp-info{font-size:13px;padding:5px;margin:0}
+#panel .hoopPark .hp-more{flex-direction:column;flex-wrap:nowrap}
+#panel .hoopPark .hp-more button{width:100%}
+#panel .bb-play .bb-sea{height:calc(100dvh - 166px - env(safe-area-inset-bottom))}
+#panel .bb-play .bb-bar,#panel .bb-play .bb-nav{padding:3px 6px;font-size:14px}
+}
+@media(orientation:landscape) and (max-height:365px){
+.playtools button,.playfoot button,#panel .hoopPark button{min-height:37px}
+.playhint{padding:3px 4px;line-height:1.2}
+#panel .hoopPark .hp-flex{gap:2px}
+}

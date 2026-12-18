@@ -1,0 +1,16 @@
+# 測試截圖、製作途中產生的音檔和本機工具不納入版本。
+/tmp/
+/private/
+/*.pdf
+/家用完整版.html
+/assets/*.png
+/work/*
+!/work/template.html
+!/work/*.cjs
+!/work/*.py
+!/work/*.ps1
+!/work/*.json
+node_modules/
+__pycache__/
+Thumbs.db
+.DS_Store
